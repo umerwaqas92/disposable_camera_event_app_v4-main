@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create New Event</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec7f13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }.no-scrollbar {
+            -ms-overflow-style: none;scrollbar-width: none;}input[type=range] {
+            -webkit-appearance: none; 
+            background: transparent; 
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: #ec7f13;
+            cursor: pointer;
+            margin-top: -10px; 
+            border: 3px solid white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #e5e7eb;
+            border-radius: 2px;
+        }.dark input[type=range]::-webkit-slider-runnable-track {
+            background: #4b5563;
+        }
+        .dark input[type=range]::-webkit-slider-thumb {
+            border-color: #2c2219;
+        }.toggle-checkbox:checked {
+            right: 0;
+            border-color: #ec7f13;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #ec7f13;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] dark:text-white font-display antialiased selection:bg-primary/30">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24 group/design-root">
+<div class="flex items-center bg-white/90 dark:bg-[#221910]/90 backdrop-blur-sm p-4 pt-8 pb-3 justify-between sticky top-0 z-50 shadow-[0_1px_2px_rgba(0,0,0,0.03)] dark:border-b dark:border-white/5 transition-colors">
+<div class="text-[#181411] dark:text-white flex size-10 shrink-0 items-center justify-center cursor-pointer rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</div>
+<h2 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">New Event</h2>
+<div class="flex w-12 items-center justify-end cursor-pointer">
+<p class="text-primary hover:text-orange-600 dark:hover:text-orange-400 text-base font-bold leading-normal tracking-[0.015em] shrink-0 transition-colors">Next</p>
+</div>
+</div>
+<div class="flex flex-col px-4 pt-6 gap-8">
+<div class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-gray-100 dark:bg-white/5 group cursor-pointer shadow-sm ring-1 ring-black/5 dark:ring-white/10">
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Abstract blurry party lights with warm tones" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAqqhZjv9YOenNPWm5RD0ki7lABMfe0pf_fcd0HtdsVOkhlhK7HMCGh8S8Pxs7YbdTa3sGg2AG9khloqBbBiKJQ4jNjOMtl8jyl67HHpuJVFY377JZcfavfs5uX7Lq4jZH5a_QaLWa2wHw4QS_Bp48qhs25r6wvNKmvvsH8_OpbmgSj4a2sincYp1dyD5MAPoGZ-YfeEpRiHAUyxRCYCZeFoT6YtLyjSq4dSxkVWgv0KXZe1B-GPN1LQR2HyYlNussQ9kZ10bWqdEo");'></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center z-10">
+<div class="w-14 h-14 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center mb-3 shadow-lg ring-1 ring-white/30 transition-transform group-active:scale-95">
+<span class="material-symbols-outlined text-white text-3xl">add_a_photo</span>
+</div>
+<span class="text-white font-bold text-sm tracking-wide drop-shadow-md">Change Cover</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="sr-only" for="event-name">Event Name</label>
+<input class="w-full bg-transparent border-none text-[#181411] dark:text-white text-[32px] font-extrabold leading-tight placeholder:text-gray-300 dark:placeholder:text-gray-700 focus:ring-0 p-0 tracking-tight" id="event-name" placeholder="Name your event..." type="text"/>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium ml-1">Example: Saturday Night Fever, Roadtrip '24</p>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest px-1 mb-1">Timing</h3>
+<div class="flex flex-col rounded-2xl overflow-hidden shadow-sm ring-1 ring-black/5 dark:ring-white/10">
+<div class="flex items-center gap-4 bg-white dark:bg-[#2c2219] px-4 py-4 justify-between border-b border-gray-100 dark:border-white/5 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-xl">calendar_today</span>
+</div>
+<p class="text-[#181411] dark:text-white text-base font-bold leading-normal flex-1 truncate">Starts</p>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<p class="text-primary text-base font-semibold leading-normal">Today at 8:00 PM</p>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 text-sm">arrow_forward_ios</span>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-[#2c2219] px-4 py-4 justify-between cursor-pointer hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-gray-100 dark:bg-white/10 flex items-center justify-center text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-xl">event_busy</span>
+</div>
+<p class="text-[#181411] dark:text-white text-base font-bold leading-normal flex-1 truncate">Ends</p>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<p class="text-gray-500 dark:text-gray-400 text-base font-medium leading-normal">Tomorrow at 2:00 AM</p>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 text-sm">arrow_forward_ios</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h3 class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest px-1">Camera Rules</h3>
+<div class="bg-white dark:bg-[#2c2219] rounded-2xl p-5 shadow-sm ring-1 ring-black/5 dark:ring-white/10">
+<div class="flex justify-between items-center mb-4">
+<span class="font-bold text-lg text-[#181411] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">shutter_speed</span>
+                        Reveal Photos
+                    </span>
+<span class="text-primary font-bold text-sm bg-primary/10 px-2 py-1 rounded-md">Next Morning</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="py-3 px-2 rounded-xl border border-gray-200 dark:border-white/10 text-sm font-semibold text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">Instant</button>
+<button class="py-3 px-2 rounded-xl bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 ring-2 ring-primary ring-offset-2 ring-offset-white dark:ring-offset-[#2c2219]">Next Day</button>
+<button class="py-3 px-2 rounded-xl border border-gray-200 dark:border-white/10 text-sm font-semibold text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">Custom</button>
+</div>
+</div>
+<div class="bg-white dark:bg-[#2c2219] rounded-2xl p-5 shadow-sm ring-1 ring-black/5 dark:ring-white/10">
+<div class="flex justify-between items-center mb-1">
+<span class="font-bold text-lg text-[#181411] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">camera_roll</span>
+                        Roll Size
+                    </span>
+<span class="text-[#181411] dark:text-white font-bold text-lg tabular-nums">24</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-6 font-medium">Shots allowed per guest</p>
+<div class="relative w-full h-8 flex items-center px-1">
+<input class="w-full" max="100" min="10" type="range" value="24"/>
+</div>
+<div class="flex justify-between text-xs text-gray-400 mt-1 font-bold tracking-wide uppercase">
+<span>10</span>
+<span>Unlimited</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest px-1 mb-1">Folders &amp; Categories</h3>
+<div class="bg-white dark:bg-[#2c2219] rounded-2xl p-5 shadow-sm ring-1 ring-black/5 dark:ring-white/10 flex flex-col gap-6">
+<div class="flex justify-between items-center">
+<div class="flex flex-col gap-0.5">
+<span class="font-bold text-lg text-[#181411] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">folder_open</span>
+                    Guest Selection
+                </span>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Allow guests to choose folder</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-gray-600 dark:text-gray-300">Custom Folders</label>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<div class="flex-1 relative">
+<input class="w-full bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-xl px-4 py-3 text-sm font-medium text-[#181411] dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent placeholder:text-gray-400" placeholder="Folder Name" type="text" value="Main Event"/>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl hover:bg-red-50 dark:hover:bg-red-900/20 text-gray-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex-1 relative">
+<input class="w-full bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-xl px-4 py-3 text-sm font-medium text-[#181411] dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent placeholder:text-gray-400" placeholder="Folder Name" type="text" value="Behind The Scenes"/>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl hover:bg-red-50 dark:hover:bg-red-900/20 text-gray-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<button class="flex items-center justify-center gap-2 w-full py-3 border border-dashed border-gray-300 dark:border-gray-600 rounded-xl text-gray-500 dark:text-gray-400 hover:text-primary hover:border-primary hover:bg-primary/5 transition-all group mt-1">
+<span class="material-symbols-outlined text-[20px] group-hover:scale-110 transition-transform">add_circle</span>
+<span class="text-sm font-bold">Add Another Folder</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-end px-1">
+<h3 class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest">Film Stock</h3>
+<span class="text-primary text-sm font-bold cursor-pointer hover:underline">See all</span>
+</div>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-4 pt-1 -mx-4 px-4 scroll-pl-4 snap-x">
+<div class="flex flex-col gap-2 shrink-0 group cursor-pointer snap-start w-28">
+<div class="relative w-28 h-40 rounded-xl overflow-hidden border-[3px] border-primary shadow-xl shadow-primary/20 transition-all active:scale-95">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Warm vintage 90s style photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuClyKkg1nKFX85Ke65nrT_5RpOFy6yvg7Hk057020BGFasr3iF3MKPlKYSu0YAr1mQhNPFLBMqB0AfcISaSuI2T2acGvCpj2l9RoTbWN6mKuqpnu8BrJIKXBRkei2Oe3hfXnsF98fr8NH1zfsZqVoSh0wnuL4ie11_YbTRN5HTResFa7mWS4hV0nCnN8WfOXLwuBIvxbgOqDdJXRbjyIaFhsSfFMvK7ynRQS1xwwykiJt9kvdrRQxv16z6ZiYUpJvaOlL_KudLCefY");'></div>
+<div class="absolute inset-0 bg-primary/10"></div>
+<div class="absolute top-2 right-2 bg-primary text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">Active</div>
+</div>
+<span class="text-center text-sm font-bold text-primary">Vintage 90s</span>
+</div>
+<div class="flex flex-col gap-2 shrink-0 group cursor-pointer snap-start w-28">
+<div class="relative w-28 h-40 rounded-xl overflow-hidden border-[3px] border-transparent group-hover:border-primary/30 transition-all active:scale-95 bg-gray-200">
+<div class="absolute inset-0 bg-cover bg-center grayscale contrast-125" data-alt="High contrast black and white party photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD21pSrr6tBo58yYwrOesOZt2HU6b89o_sVmnCuCiQUcR8OFqxN9NXTyzgXQbHftA_w9I4uou2ZJLp9G4wSy-OQ6i7bCo39D3gxUq7W08Ntes_fFml6NIO6wqwq6hqq4DGUu7Z4WI1T7xSSgGsBpbuN0QN8huUrscH43910kHd1Uag72y6Vb8OkLznO-GxbaYIl8oi4zLwb5tgUtBp_ZedT8WUDwZPXxd0sMpAknNThAhuRJkpJXQeoVf_Ea2i2YGc6zE4VcCxBD-M");'></div>
+</div>
+<span class="text-center text-sm font-bold text-gray-500 dark:text-gray-400 group-hover:text-primary transition-colors">Noir B&amp;W</span>
+</div>
+<div class="flex flex-col gap-2 shrink-0 group cursor-pointer snap-start w-28">
+<div class="relative w-28 h-40 rounded-xl overflow-hidden border-[3px] border-transparent group-hover:border-primary/30 transition-all active:scale-95 bg-gray-200">
+<div class="absolute inset-0 bg-cover bg-center saturate-150" data-alt="Saturated colorful photo of disco lights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCKT0BM9ew_g7IcsW_VoLUKpRLD9QPOsxHIUzoN-mC3hLIQRvl6aRW7NEolTnuoGNoeSywNPoaNaPmKEBQ55GE4NjN_hYPH6iG-xIsaNy62JO2VoJ30EElF-z2aOgY_femlFB2R7KC-AW-K0nIghCZYJ5xA2NpM6IXZz-ttPfxQ0Qv8_WWUESDcEwUR_DkYUQwxmzDM58jzScFGiNSSAcaIl8IUFtjyXeRO0pChr9X07Kc6dkUy89q4pWoT2slyiQUbuFIrnVDmryU");'></div>
+</div>
+<span class="text-center text-sm font-bold text-gray-500 dark:text-gray-400 group-hover:text-primary transition-colors">Vivid Pop</span>
+</div>
+<div class="flex flex-col gap-2 shrink-0 group cursor-pointer snap-start w-28">
+<div class="relative w-28 h-40 rounded-xl overflow-hidden border-[3px] border-transparent group-hover:border-primary/30 transition-all active:scale-95 bg-gray-200">
+<div class="absolute inset-0 bg-cover bg-center sepia-[.4]" data-alt="Faded sepia toned film photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpKwqVWHyDa4PFwXjEuYmuLrgO3pCQV7vVZhfDmkvsTMfpjBt2Jy2igtiFWiMcPWfICTG2qAcbfWZw_JWv3XdHv5NMJSi_Q8JzNAHJYdMdYRiMfM2NtYEctF0Yt8e5p_l-ZpqyGJa16PcCweljOqpu7QjA8Io2EWizs__GWTbNi2ILzhHgT9ipTqbOKRip6LbykWJbyNfcXC1Evyjf3gFOOjcPvjb6RU9CgFjaamrZdybIXKcmucPht46WWNwWiztGUZU76fODqrw");'></div>
+</div>
+<span class="text-center text-sm font-bold text-gray-500 dark:text-gray-400 group-hover:text-primary transition-colors">Disposable</span>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 w-full bg-white/80 dark:bg-[#221910]/80 backdrop-blur-xl px-4 py-4 border-t border-gray-100 dark:border-white/5 z-40 safe-area-pb">
+<button class="w-full h-14 bg-primary rounded-full text-white font-bold text-lg shadow-lg shadow-primary/30 flex items-center justify-center gap-2 hover:bg-orange-600 transition-colors active:scale-[0.98]">
+<span class="tracking-wide">Create Event</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

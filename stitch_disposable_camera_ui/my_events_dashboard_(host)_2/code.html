@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Events Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                "primary": "#ec7f13",
+                "background-light": "#f8f7f6",
+                "background-dark": "#221910",
+                },
+                fontFamily: {
+                "display": ["Plus Jakarta Sans", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom blur for hidden photos state */
+        .blur-overlay {
+            backdrop-filter: blur(8px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark font-display overflow-x-hidden pb-24">
+<!-- Header -->
+<div class="sticky top-0 z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm p-4 pb-2 flex items-center justify-between border-b border-gray-200 dark:border-gray-800">
+<h2 class="text-[#181411] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] flex-1">My Events</h2>
+<div class="flex gap-3 items-center justify-end">
+<button class="flex items-center justify-center rounded-full w-10 h-10 bg-white dark:bg-[#2c2219] text-[#181411] dark:text-white shadow-sm hover:bg-gray-50 dark:hover:bg-[#3c2f25] transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex items-center justify-center rounded-full w-10 h-10 bg-white dark:bg-[#2c2219] text-[#181411] dark:text-white shadow-sm hover:bg-gray-50 dark:hover:bg-[#3c2f25] transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<!-- Segmented Control -->
+<div class="px-4 py-4">
+<div class="flex h-12 w-full items-center justify-center rounded-xl bg-[#e6e2de] dark:bg-[#3a2e24] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-md has-[:checked]:text-white text-[#897561] dark:text-[#a89a8d] transition-all duration-200 ease-in-out">
+<span class="text-sm font-bold leading-normal">Active</span>
+<input checked="" class="invisible w-0" name="event-tabs" type="radio" value="Active"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-md has-[:checked]:text-white text-[#897561] dark:text-[#a89a8d] transition-all duration-200 ease-in-out">
+<span class="text-sm font-bold leading-normal">Past</span>
+<input class="invisible w-0" name="event-tabs" type="radio" value="Past"/>
+</label>
+</div>
+</div>
+<!-- Events List -->
+<div class="flex flex-col gap-4 px-4">
+<!-- Card 1: Active Event -->
+<div class="group relative flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-[#2c2219] p-4 shadow-sm border border-gray-100 dark:border-gray-800 transition-transform active:scale-[0.99]">
+<div class="flex flex-col justify-between gap-2 flex-[2_2_0px]">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary">
+<span class="relative flex h-2 w-2 mr-1">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                                ACTIVE
+                            </span>
+</div>
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight">Sarah's 30th Birthday</p>
+<div class="flex items-center gap-1 text-[#897561] dark:text-[#9ca3af] text-sm font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Oct 24 • Ends in 4h</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">group</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">12</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">photo_camera</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">45</span>
+</div>
+</div>
+</div>
+<div class="w-full sm:w-32 aspect-video sm:aspect-square bg-center bg-no-repeat bg-cover rounded-lg flex-1 shrink-0 overflow-hidden relative" data-alt="Friends laughing and holding drinks at a birthday party" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGuhFlX3dxPSsMPWjD4py2hSKi2PeORVc5u-R9BsWNKLz8tkKS6Ll7i1AtdDdTzLPyUQP2cdQanbgI46XAHmTN6NCEalYmzxXl65BWaWYeseSQQRxL6fXYjjgNoSmC6ESRp3YodXQyY68nocPcM8UqPrjeZNUxnLT4GfzKTHPFUsoRO-RKLrvzUI3ABwJtgnWV8B-w8C5Ff1TAlTDQFTMqsXI_5m-y2U3V90qUXCDtt9xjvFat-mTzpx6UVH7dnHy7ORW__5orEaE");'>
+</div>
+</div>
+<!-- Card 2: Photos Hidden (Developing) -->
+<div class="group relative flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-[#2c2219] p-4 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex flex-col justify-between gap-2 flex-[2_2_0px]">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center gap-1 rounded-full bg-gray-100 dark:bg-gray-800 px-2.5 py-0.5 text-xs font-bold text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-gray-700">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+                                DEVELOPING
+                            </span>
+</div>
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight">Office Retreat</p>
+<div class="flex items-center gap-1 text-[#897561] dark:text-[#9ca3af] text-sm font-medium">
+<span class="material-symbols-outlined text-[16px]">date_range</span>
+<span>Oct 20-22</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-gray-400 text-[18px]">group</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">8</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-gray-400 text-[18px]">photo_library</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">120</span>
+</div>
+</div>
+</div>
+<!-- Blurred Image Container -->
+<div class="w-full sm:w-32 aspect-video sm:aspect-square rounded-lg flex-1 shrink-0 overflow-hidden relative">
+<div class="absolute inset-0 bg-center bg-no-repeat bg-cover blur-[6px] scale-110" data-alt="Abstract blurry view of a forest retreat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwJf3z0cXphENujz6FIoTDpeKAEFPX2aYO9ASApCZ0YO1PcM_i91cRzBCts_M-3pPPvIW7DdEHpusmetlxHJntPT5sx_wtSDWFlfXEYruq0q1ZOgIvpp4gJWA8VOCIWOT0NsJsg3rx3IVMWK9d9VeSD1gIj5sp_8I0a7lCsP3lqqnjTIroW9pwBzbrPdiCwD2gElntGpGycisI9PycW7BuBm_fLi6gjMA6IXp-s57DJs0_io8iMbw6Hy_oIAK2grF-0J7ytDNL00o");'></div>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white/80 text-3xl drop-shadow-lg">visibility_off</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Revealed (Past Event) -->
+<div class="group relative flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-[#2c2219] p-4 shadow-sm border border-gray-100 dark:border-gray-800 opacity-90 hover:opacity-100">
+<div class="flex flex-col justify-between gap-2 flex-[2_2_0px]">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center gap-1 rounded-full bg-green-100 dark:bg-green-900/30 px-2.5 py-0.5 text-xs font-bold text-green-700 dark:text-green-400">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                                REVEALED
+                            </span>
+</div>
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight">Summer BBQ</p>
+<div class="flex items-center gap-1 text-[#897561] dark:text-[#9ca3af] text-sm font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>July 4</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary/70 text-[18px]">group</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">20</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary/70 text-[18px]">photo_library</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">88</span>
+</div>
+</div>
+</div>
+<div class="w-full sm:w-32 aspect-video sm:aspect-square bg-center bg-no-repeat bg-cover rounded-lg flex-1 shrink-0 overflow-hidden relative" data-alt="Close up of grilling burgers on a bbq" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNrS59sU_MT2eiDEu_kKuLBfuXtIEG-ckQmhIg6Zh-iH44CIfVYBoZtCIvw_rOLZ9u0EbpTDZlEEHBTj0MwXKdDtePcM10dUzZifW_SuXYjS42oA90RoSG7LYmOfDQDojtZXrdoeCrKTG7bldWS3cGGLVPRRpMQd-8A-dVSBBWtGNmyrFBKCSqyrxoiLSalh7yoT6GlrJy0UGRWylk3pmoDLJ4c6hHC2qHn7x-yEtP1-8ey82vCIHIOubxw4v_4EmTV5iC_f1fo1w");'>
+</div>
+</div>
+<!-- Card 4: Upcoming/Empty State Example (just another active for variety) -->
+<div class="group relative flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-[#2c2219] p-4 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex flex-col justify-between gap-2 flex-[2_2_0px]">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary">
+<span class="material-symbols-outlined text-[14px]">timelapse</span>
+                                REVEALS IN 12H
+                            </span>
+</div>
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight">Weekend Roadtrip</p>
+<div class="flex items-center gap-1 text-[#897561] dark:text-[#9ca3af] text-sm font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Nov 12-14</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">group</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">4</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">photo_camera</span>
+<span class="text-[#181411] dark:text-gray-200 text-sm font-semibold">23</span>
+</div>
+</div>
+</div>
+<div class="w-full sm:w-32 aspect-video sm:aspect-square rounded-lg flex-1 shrink-0 overflow-hidden relative">
+<div class="absolute inset-0 bg-center bg-no-repeat bg-cover blur-[4px]" data-alt="Blurred view of a mountain road" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA102Mbdejg21U58egLAivrRrBuAriqTF7qRjR4nXS930_4GlHX0N1h59ph_iVpMPHdLHTFsDkinbgRgvJk6LbKeM7mWvkItyJ7f1fFXnHZ1DN8vnZ9ZM5SaQ4aPVousCNb6wAiL-E7_Pc_xzHw9gDViYgHBfe3XBZc_4klxdHfHLPGUHNTuJnfk4svuck7iWuMukOKx89lxsUJO47Ew74Si8L9nCY7vK1oNf3DKOiKnsJhP7To_2V7wBnqkw2_kg5GX3Lr9QR_p-I");'></div>
+<div class="absolute inset-0 bg-black/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-white/90 text-3xl drop-shadow-lg">hourglass_top</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="fixed bottom-24 right-6 z-20">
+<button class="flex items-center justify-center w-14 h-14 bg-primary text-white rounded-full shadow-[0_4px_10px_rgba(236,127,19,0.4)] hover:bg-primary/90 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 w-full bg-white dark:bg-[#2c2219] border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 px-6 z-30">
+<div class="flex items-center justify-between h-16 max-w-lg mx-auto">
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-primary">
+<span class="material-symbols-outlined fill-1">event_note</span>
+<span class="text-[10px] font-bold">Events</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors">
+<span class="material-symbols-outlined">camera</span>
+<span class="text-[10px] font-medium">Camera</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+<!-- Safe Area Spacer for iOS -->
+<div class="h-4 w-full"></div>
+</div>
+</div>
+</body></html>

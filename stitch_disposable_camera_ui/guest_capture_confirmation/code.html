@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guest Capture Confirmation</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec7f13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-hidden bg-background-light dark:bg-background-dark">
+<!-- Top Bar with Event Name -->
+<div class="flex items-center p-4 justify-center">
+<h2 class="text-[#181411] dark:text-white text-sm font-bold tracking-wide uppercase opacity-70">Sarah's Birthday Bash</h2>
+</div>
+<!-- Main Content Area: Centered -->
+<div class="flex flex-1 flex-col items-center justify-center px-6 py-8 w-full max-w-md mx-auto">
+<!-- Success Icon -->
+<div class="flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 dark:bg-primary/20 mb-6">
+<span class="material-symbols-outlined text-primary text-5xl font-bold">check</span>
+</div>
+<!-- Polaroid Preview with Tilt -->
+<div class="relative w-64 p-3 bg-white dark:bg-neutral-800 shadow-[0_8px_30px_rgb(0,0,0,0.12)] rounded-lg -rotate-2 mb-8 transform transition-transform duration-500 hover:rotate-0">
+<div class="aspect-[4/5] w-full bg-neutral-200 dark:bg-neutral-700 rounded overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Candid photo of party guests laughing" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZfNDUE1OEQC651FEWZ_0Xgn6hxqeo-28gM3idGak8yta-o2bmwAfCh5omGcyrA0c95gaYcDKrsUQHZSRoAh4JjzlmZla5SA1nrn748sp5A_ry-2jzenViXUdjPPIyL3FMz5D9ocI6aEzYbTrXTgZbMNidFCOva5IVjnYGqoMtAqzPhl6mDpxENXvzBBmWOs0NvFWv4zbvmYLkWxZPjUgbS7VSTlS7h6YfYSloyWH0WQIZgW7q8K1RLJcuh8yglybgpGKEodlaQ1g');">
+</div>
+</div>
+<div class="pt-3 pb-1 text-center">
+<p class="text-xs font-medium text-neutral-400 dark:text-neutral-500 tracking-wider">#024</p>
+</div>
+</div>
+<!-- Headline -->
+<h1 class="text-[#181411] dark:text-white tracking-tight text-[32px] font-extrabold leading-tight text-center mb-2">Nice shot!</h1>
+<!-- Body Text -->
+<p class="text-neutral-600 dark:text-neutral-300 text-base font-normal leading-normal text-center max-w-[280px]">
+                Your photo has been successfully added to the event album.
+            </p>
+</div>
+<!-- Bottom Actions -->
+<div class="flex flex-col gap-3 px-6 pb-10 pt-4 w-full max-w-md mx-auto">
+<!-- Primary Action -->
+<button class="flex items-center justify-center gap-2 w-full bg-primary hover:bg-orange-600 text-white font-bold text-lg h-14 rounded-full shadow-lg shadow-primary/30 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-2xl">camera_alt</span>
+                Take Another Shot
+            </button>
+<!-- Secondary Action -->
+<button class="flex items-center justify-center w-full bg-transparent hover:bg-neutral-100 dark:hover:bg-neutral-800 text-neutral-600 dark:text-neutral-300 font-semibold text-base h-12 rounded-full transition-colors">
+                Back to Home
+            </button>
+</div>
+</div>
+</body></html>

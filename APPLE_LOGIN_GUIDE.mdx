@@ -1,0 +1,253 @@
+# Apple Login Setup Guide
+
+A simple step-by-step guide to add Sign in with Apple to your Flutter + Supabase app.
+
+---
+
+## Overview
+
+Apple login requires three parts to be configured:
+1. **Apple Developer Portal** - Create App ID, Services ID, and Private Key
+2. **Supabase Dashboard** - Configure Apple provider
+3. **iOS App (Xcode)** - Add Sign in with Apple capability
+
+---
+
+## Part 1: Apple Developer Portal Setup
+
+### Step 1: Create or Verify App ID
+
+1. Go to [Apple Developer Portal](https://developer.apple.com/account/resources/identifiers/list)
+2. Go to **Identifiers** → Filter by **App IDs**
+3. Find your app bundle ID (e.g., `com.yourcompany.yourapp`)
+4. Click on it and verify **Sign in with Apple** is enabled under **Capabilities**
+5. If not, click **Edit** → check **Sign in with Apple** → **Save**
+
+### Step 2: Create a Services ID
+
+1. In **Identifiers**, click **+** → Select **Services IDs**
+2. Click **Continue**
+3. Enter description: `Your App Name Service`
+4. Enter Bundle ID: `com.yourcompany.yourapp.service` (use `.service` or `.signin` suffix)
+5. Click **Continue** → **Register**
+
+### Step 3: Configure Services ID
+
+1. Select your newly created Services ID
+2. Check **Sign in with Apple**
+3. Click **Configure**
+4. Add your **Supabase callback URL**:
+   ```
+   https://your-project-id.supabase.co/auth/v1/callback
+   ```
+5. Click **Save** → **Continue** → **Save**
+
+### Step 4: Create a Private Key (.p8)
+
+1. Go to **Certificates, Identifiers & Profiles** → **Keys**
+2. Click **+** to create a new key
+3. Enter a name: `Supabase Apple Sign In`
+4. ✅ Check **Sign in with Apple**
+5. Click **Configure** and select your primary App ID
+6. Click **Continue** → **Register**
+7. **Download the `.p8` file** (you can only download it once!)
+8. Note the **Key ID** (10 characters, shown next to the key)
+
+### Step 5: Get Your Team ID
+
+Your Team ID is displayed at the **top right** of Apple Developer Portal (10 characters)
+
+---
+
+## Part 2: Supabase Dashboard Setup
+
+1. Go to your **Supabase Dashboard** → **Authentication** → **Providers**
+2. Find and select **Apple**
+3. Enable **Sign in with Apple**
+4. Configure the fields:
+
+| Field | Value |
+|-------|-------|
+| **Client IDs** | `com.yourcompany.yourapp.service,com.yourcompany.yourapp` |
+| **Secret Key** | Paste your `.p8` file content (including header/footer) |
+| **Callback URL** | `https://your-project-id.supabase.co/auth/v1/callback` |
+
+5. Click **Save**
+
+### Important: Client IDs Format
+
+The **Client IDs** field is a comma-separated list that must include:
+- Your **Services ID** (for web OAuth)
+- Your **App Bundle ID** (for native iOS)
+
+Example:
+```
+com.example.app.service,com.example.app
+```
+
+---
+
+## Part 3: iOS App Configuration (Xcode)
+
+### Step 1: Add Sign in with Apple Capability
+
+1. Open `ios/Runner.xcworkspace` in Xcode
+2. Select **Runner** project → **Runner** target
+3. Go to **Signing & Capabilities** tab
+4. Click **+ Capability**
+5. Search and add **Sign in with Apple**
+
+### Step 2: Verify Entitlements
+
+The `Runner.entitlements` file should now include:
+```xml
+<key>com.apple.developer.applesignin</key>
+<array>
+    <string>Default</string>
+</array>
+```
+
+### Step 3: Install Dependencies
+
+Add to your `pubspec.yaml`:
+```yaml
+dependencies:
+  sign_in_with_apple: ^7.0.1
+  crypto: ^3.0.0
+```
+
+Run:
+```bash
+flutter pub get
+```
+
+---
+
+## Part 4: Code Implementation
+
+### Add Apple Login Function
+
+```dart
+import 'dart:io';
+import 'package:crypto/crypto.dart';
+import 'package:convert/convert.dart';
+import 'package:sign_in_with_apple/sign_in_with_apple.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+
+Future<void> signInWithApple() async {
+  if (Platform.isIOS) {
+    // Generate nonce for security
+    final rawNonce = _generateNonce();
+    final hashedNonce = _sha256ofString(rawNonce);
+
+    // Get Apple credential
+    final credential = await SignInWithApple.getAppleIDCredential(
+      scopes: [
+        AppleIDAuthorizationScopes.email,
+        AppleIDAuthorizationScopes.fullName,
+      ],
+      nonce: hashedNonce,
+    );
+
+    final idToken = credential.identityToken;
+    if (idToken == null) {
+      throw Exception('Could not find ID Token');
+    }
+
+    // Sign in to Supabase
+    await Supabase.instance.client.auth.signInWithIdToken(
+      provider: OAuthProvider.apple,
+      idToken: idToken,
+      nonce: rawNonce,
+    );
+  }
+}
+
+String _generateNonce([int length = 32]) {
+  final charset =
+      '0123456789ABCDEFGHIJKLMNOPQRSTUVXYZabcdefghijklmnopqrstuvwxyz-._';
+  final random = Random.secure();
+  return List.generate(length, (_) => charset[random.nextInt(charset.length)])
+      .join();
+}
+
+String _sha256ofString(String input) {
+  final bytes = utf8.encode(input);
+  final digest = sha256.convert(bytes);
+  return digest.toString();
+}
+```
+
+### Add Apple Login Button
+
+```dart
+// Add to your login screen
+if (Platform.isIOS) {
+  ElevatedButton(
+    onPressed: signInWithApple,
+    child: Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Icon(Icons.apple, size: 20),
+        SizedBox(width: 8),
+        Text('Continue with Apple'),
+      ],
+    ),
+  ),
+}
+```
+
+---
+
+## Common Issues & Fixes
+
+### Issue: "Unacceptable audience in id_token"
+
+**Error:**
+```
+AuthApiException: Unacceptable audience in id_token: [com.yourapp.app]
+```
+
+**Fix:**
+Add your **App Bundle ID** to the Client IDs in Supabase:
+```
+com.yourapp.service,com.yourapp.app
+```
+
+### Issue: Apple Login Not Working on Simulator
+
+**Fix:** Test on a real device. Simulator has limitations with Apple Sign In.
+
+### Issue: "Secret key should be a JWT"
+
+**Fix:** Paste the entire `.p8` file content including header/footer:
+```
+-----BEGIN PRIVATE KEY-----
+MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQg...
+... (entire content)
+-----END PRIVATE KEY-----
+```
+
+---
+
+## Checklist
+
+Use this checklist to verify your setup:
+
+- [ ] App ID has Sign in with Apple enabled
+- [ ] Services ID created and configured
+- [ ] Services ID has Supabase callback URL
+- [ ] Private key (.p8) downloaded and saved
+- [ ] Team ID and Key ID noted
+- [ ] Supabase Client IDs include both Services ID and Bundle ID
+- [ ] Supabase Secret Key has the full .p8 content
+- [ ] Xcode has Sign in with Apple capability added
+- [ ] `sign_in_with_apple` package installed
+- [ ] Code implementation added
+
+---
+
+## Need Help?
+
+- [Supabase Apple Auth Docs](https://supabase.com/docs/guides/auth/social-login/auth-apple)
+- [Sign in with Apple Flutter Package](https://pub.dev/packages/sign_in_with_apple)

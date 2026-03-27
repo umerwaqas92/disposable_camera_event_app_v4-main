@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Host Sign Up</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec7f13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-sm">
+<!-- Header -->
+<div class="flex items-center px-4 py-4 justify-between bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<button class="text-stone-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-stone-100 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h2 class="text-stone-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Become a Host</h2>
+</div>
+<!-- Main Content -->
+<div class="flex-1 flex flex-col px-6 pb-6">
+<!-- Title Section -->
+<div class="pt-4 pb-6">
+<h1 class="text-stone-900 dark:text-white text-3xl font-extrabold leading-tight tracking-tight mb-3">
+                    Create your <span class="text-primary">Host Account</span>
+</h1>
+<p class="text-stone-500 dark:text-stone-400 text-base font-medium leading-normal">
+                    Start capturing every POV at your next event securely.
+                </p>
+</div>
+<!-- Social Login -->
+<div class="flex flex-col gap-3 pb-6">
+<button class="relative flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-stone-900 dark:text-white font-semibold transition-transform active:scale-[0.98]">
+<!-- Apple Icon Simulation using Material Symbol for demo purposes, normally SVG -->
+<span class="absolute left-4 flex items-center">
+<span class="material-symbols-outlined text-[22px]">ios</span>
+</span>
+<span>Continue with Apple</span>
+</button>
+<button class="relative flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-stone-900 dark:text-white font-semibold transition-transform active:scale-[0.98]">
+<!-- Google Icon Simulation -->
+<span class="absolute left-4 flex items-center text-primary">
+<span class="material-symbols-outlined text-[22px]">account_circle</span>
+</span>
+<span>Continue with Google</span>
+</button>
+</div>
+<!-- Divider -->
+<div class="relative flex items-center justify-center pb-6">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-stone-200 dark:border-stone-700"></div>
+</div>
+<div class="relative bg-background-light dark:bg-background-dark px-4">
+<span class="text-stone-400 text-sm font-medium">or sign up with email</span>
+</div>
+</div>
+<!-- Form Fields -->
+<div class="flex flex-col gap-5">
+<!-- Email Field -->
+<div class="flex flex-col gap-2">
+<label class="text-stone-900 dark:text-stone-200 text-sm font-bold leading-normal">Email</label>
+<div class="relative flex items-center">
+<input class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-stone-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 focus:border-primary h-12 placeholder:text-stone-400 px-4 text-base font-normal leading-normal transition-all" placeholder="you@example.com" type="email" value="alex@event.com"/>
+<div class="absolute right-3 flex items-center pointer-events-none text-green-600">
+<span class="material-symbols-outlined text-xl">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-2">
+<label class="text-stone-900 dark:text-stone-200 text-sm font-bold leading-normal">Password</label>
+<div class="relative flex items-center">
+<input class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-stone-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 focus:border-primary h-12 placeholder:text-stone-400 px-4 pr-12 text-base font-normal leading-normal transition-all" placeholder="Min. 8 characters" type="password"/>
+<button class="absolute right-0 h-full w-12 flex items-center justify-center text-stone-400 hover:text-stone-600 dark:hover:text-stone-200">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+</div>
+<!-- Password Strength Meter -->
+<div class="flex gap-1.5 mt-1">
+<div class="h-1 flex-1 rounded-full bg-green-500"></div>
+<div class="h-1 flex-1 rounded-full bg-green-500"></div>
+<div class="h-1 flex-1 rounded-full bg-stone-200 dark:bg-stone-700"></div>
+<div class="h-1 flex-1 rounded-full bg-stone-200 dark:bg-stone-700"></div>
+</div>
+<p class="text-xs text-stone-500 dark:text-stone-400 font-medium">Medium strength</p>
+</div>
+<!-- Confirm Password Field -->
+<div class="flex flex-col gap-2">
+<label class="text-stone-900 dark:text-stone-200 text-sm font-bold leading-normal">Confirm Password</label>
+<div class="relative flex items-center">
+<input class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-stone-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 focus:border-primary h-12 placeholder:text-stone-400 px-4 pr-12 text-base font-normal leading-normal transition-all" placeholder="Re-enter password" type="password"/>
+<button class="absolute right-0 h-full w-12 flex items-center justify-center text-stone-400 hover:text-stone-600 dark:hover:text-stone-200">
+<span class="material-symbols-outlined text-xl">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Privacy Trust Signal -->
+<div class="flex items-start gap-3 p-3 bg-primary/10 rounded-lg mt-2">
+<span class="material-symbols-outlined text-primary text-xl shrink-0 mt-0.5">lock</span>
+<p class="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
+<span class="font-bold text-stone-900 dark:text-white">Secure &amp; Private.</span> Your event data is encrypted and we never share your memories without permission.
+                    </p>
+</div>
+</div>
+<!-- Spacer -->
+<div class="flex-1 min-h-[40px]"></div>
+<!-- Action Area -->
+<div class="flex flex-col gap-4 mt-auto">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-4 bg-primary text-white font-bold text-lg shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all active:scale-[0.98]">
+                    Create Account
+                </button>
+<p class="text-center text-xs text-stone-500 dark:text-stone-400 leading-normal px-4">
+                    By joining, you agree to our <a class="text-primary font-semibold hover:underline" href="#">Terms of Service</a> and <a class="text-primary font-semibold hover:underline" href="#">Privacy Policy</a>.
+                </p>
+</div>
+</div>
+<!-- Footer Login Link -->
+<div class="pb-8 pt-2 text-center">
+<p class="text-stone-900 dark:text-white text-sm font-medium">
+                Already have an account? <a class="text-primary font-bold hover:underline" href="#">Log In</a>
+</p>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Host Camera Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec7f13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-1 {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden pb-24">
+<div class="sticky top-0 z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm p-4 pb-2 flex items-center justify-between border-b border-gray-200 dark:border-gray-800">
+<h2 class="text-[#181411] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] flex-1">Select Camera</h2>
+<div class="flex gap-3 items-center justify-end">
+<button class="flex items-center justify-center rounded-full w-10 h-10 bg-white dark:bg-[#2c2219] text-[#181411] dark:text-white shadow-sm hover:bg-gray-50 dark:hover:bg-[#3c2f25] transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex items-center justify-center rounded-full w-10 h-10 bg-white dark:bg-[#2c2219] text-[#181411] dark:text-white shadow-sm hover:bg-gray-50 dark:hover:bg-[#3c2f25] transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<div class="px-4 pt-6 pb-2">
+<p class="text-[#897561] dark:text-[#a89a8d] text-sm font-bold uppercase tracking-wider">Active Events</p>
+</div>
+<div class="flex flex-col gap-4 px-4">
+<div class="flex flex-col rounded-2xl bg-white dark:bg-[#2c2219] shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden">
+<div class="relative w-full aspect-[16/9] bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGuhFlX3dxPSsMPWjD4py2hSKi2PeORVc5u-R9BsWNKLz8tkKS6Ll7i1AtdDdTzLPyUQP2cdQanbgI46XAHmTN6NCEalYmzxXl65BWaWYeseSQQRxL6fXYjjgNoSmC6ESRp3YodXQyY68nocPcM8UqPrjeZNUxnLT4GfzKTHPFUsoRO-RKLrvzUI3ABwJtgnWV8B-w8C5Ff1TAlTDQFTMqsXI_5m-y2U3V90qUXCDtt9xjvFat-mTzpx6UVH7dnHy7ORW__5orEaE");'>
+<div class="absolute top-3 left-3">
+<span class="inline-flex items-center gap-1 rounded-full bg-white/90 backdrop-blur px-2.5 py-1 text-xs font-bold text-primary">
+<span class="relative flex h-2 w-2 mr-1">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                            LIVE
+                        </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#181411] dark:text-white text-lg font-bold leading-tight">Sarah's 30th Birthday</h3>
+<div class="flex items-center gap-1.5 mt-1 text-[#897561] dark:text-[#9ca3af] text-sm font-medium">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>12 / 24 shots remaining</span>
+</div>
+</div>
+<button class="bg-primary text-white px-6 py-2 rounded-xl font-bold text-sm shadow-[0_4px_10px_rgba(236,127,19,0.3)] active:scale-95 transition-all">
+                            Select
+                        </button>
+</div>
+</div>
+</div>
+<div class="flex flex-col rounded-2xl bg-white dark:bg-[#2c2219] shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden">
+<div class="relative w-full aspect-[16/9] bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNrS59sU_MT2eiDEu_kKuLBfuXtIEG-ckQmhIg6Zh-iH44CIfVYBoZtCIvw_rOLZ9u0EbpTDZlEEHBTj0MwXKdDtePcM10dUzZifW_SuXYjS42oA90RoSG7LYmOfDQDojtZXrdoeCrKTG7bldWS3cGGLVPRRpMQd-8A-dVSBBWtGNmyrFBKCSqyrxoiLSalh7yoT6GlrJy0UGRWylk3pmoDLJ4c6hHC2qHn7x-yEtP1-8ey82vCIHIOubxw4v_4EmTV5iC_f1fo1w");'>
+<div class="absolute top-3 left-3">
+<span class="inline-flex items-center gap-1 rounded-full bg-white/90 backdrop-blur px-2.5 py-1 text-xs font-bold text-primary">
+<span class="relative flex h-2 w-2 mr-1">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                            LIVE
+                        </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#181411] dark:text-white text-lg font-bold leading-tight">Summer BBQ Bash</h3>
+<div class="flex items-center gap-1.5 mt-1 text-[#897561] dark:text-[#9ca3af] text-sm font-medium">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>5 / 24 shots remaining</span>
+</div>
+</div>
+<button class="bg-primary text-white px-6 py-2 rounded-xl font-bold text-sm shadow-[0_4px_10px_rgba(236,127,19,0.3)] active:scale-95 transition-all">
+                            Select
+                        </button>
+</div>
+</div>
+</div>
+<div class="flex flex-col rounded-2xl bg-white dark:bg-[#2c2219] shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden opacity-80">
+<div class="relative w-full aspect-[16/9] bg-center bg-no-repeat bg-cover grayscale-[50%]" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwJf3z0cXphENujz6FIoTDpeKAEFPX2aYO9ASApCZ0YO1PcM_i91cRzBCts_M-3pPPvIW7DdEHpusmetlxHJntPT5sx_wtSDWFlfXEYruq0q1ZOgIvpp4gJWA8VOCIWOT0NsJsg3rx3IVMWK9d9VeSD1gIj5sp_8I0a7lCsP3lqqnjTIroW9pwBzbrPdiCwD2gElntGpGycisI9PycW7BuBm_fLi6gjMA6IXp-s57DJs0_io8iMbw6Hy_oIAK2grF-0J7ytDNL00o");'>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#181411] dark:text-white text-lg font-bold leading-tight">Office Retreat</h3>
+<div class="flex items-center gap-1.5 mt-1 text-[#897561] dark:text-[#9ca3af] text-sm font-medium">
+<span class="material-symbols-outlined text-[18px]">block</span>
+<span>0 / 24 shots remaining</span>
+</div>
+</div>
+<button class="bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400 px-6 py-2 rounded-xl font-bold text-sm cursor-not-allowed" disabled="">
+                            Full
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4 py-8">
+<div class="bg-primary/5 dark:bg-primary/10 border border-primary/20 rounded-xl p-4 flex gap-3">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="text-sm text-[#181411] dark:text-gray-200">
+                    Select an active event to start taking photos. Photos will be hidden until the reveal date.
+                </p>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 w-full bg-white dark:bg-[#2c2219] border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 px-6 z-30">
+<div class="flex items-center justify-between h-16 max-w-lg mx-auto">
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors">
+<span class="material-symbols-outlined">event_note</span>
+<span class="text-[10px] font-medium">Events</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-primary">
+<span class="material-symbols-outlined fill-1">camera</span>
+<span class="text-[10px] font-bold">Camera</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+<div class="h-4 w-full"></div>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery Export Options</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec7f13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white antialiased transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-2xl">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md p-4 pb-2 justify-between border-b border-gray-200 dark:border-white/10">
+<button class="text-gray-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Export Gallery</h2>
+</div>
+<div class="p-4 space-y-6">
+<!-- Summary Card -->
+<div class="flex items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-white/5 p-4 shadow-sm border border-gray-100 dark:border-white/5">
+<div class="flex flex-col justify-center gap-1 flex-[2_2_0px]">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-tight">Sarah's Wedding</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center gap-1 rounded bg-orange-50 dark:bg-orange-900/20 px-2 py-1 text-xs font-medium text-primary">
+<span class="material-symbols-outlined text-[14px]">photo_library</span> 248
+                        </span>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">1.2 GB</p>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg shrink-0 shadow-inner" data-alt="Candid wedding photo of a bride laughing" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCj9uuhYfxAtvp9eKM61Tqr4A7_Zwahq8z9r-NSlLkghM-HgREfeS-Ggz-417kdWzBul5LHwjMUr1e1ki9Du7B9L2B9yRIDiLpp5YwtwhthzzBnkPuVMXFQTYD11EY4CavsrAJaBI7odARpJvCJbNb3Tmq0pp8p5gMKMXRDvHzq0IslIgosBO61xYRCyBxuOPf3Q25qfBD8lOIJx-FLnXkxwcy9fCFL0P4gwPnTjELMyOHTMERCcdOYhsY4VMCSCigFpZQFk6-dc78");'></div>
+</div>
+<!-- Direct Download Section -->
+<div class="space-y-3">
+<h3 class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-tight tracking-wider uppercase px-1">Direct Download</h3>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-white/5 p-4 shadow-sm border border-gray-100 dark:border-white/5">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-orange-100 dark:bg-orange-900/30 text-primary">
+<span class="material-symbols-outlined text-2xl">folder_zip</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-gray-900 dark:text-white text-base font-bold leading-tight">Download ZIP Archive</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Save directly to Files app</p>
+</div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-orange-600 transition-colors text-white text-sm font-bold leading-normal">
+<span class="material-symbols-outlined mr-2 text-[18px]">download</span>
+<span>Download</span>
+</button>
+</div>
+</div>
+<!-- Cloud Sync Section -->
+<div class="space-y-3">
+<h3 class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-tight tracking-wider uppercase px-1">Sync to Cloud</h3>
+<div class="rounded-xl bg-white dark:bg-white/5 shadow-sm border border-gray-100 dark:border-white/5 overflow-hidden">
+<!-- Google Photos -->
+<div class="flex items-center justify-between p-4 border-b border-gray-100 dark:border-white/5 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center w-8 h-8 rounded-full bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined text-[18px]">photo_library</span>
+</div>
+<span class="text-gray-900 dark:text-white font-medium">Google Photos</span>
+</div>
+<button class="text-primary text-sm font-semibold hover:text-orange-600 transition-colors">Connect</button>
+</div>
+<!-- iCloud -->
+<div class="flex items-center justify-between p-4 border-b border-gray-100 dark:border-white/5 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center w-8 h-8 rounded-full bg-sky-50 dark:bg-sky-900/20 text-sky-500 dark:text-sky-400">
+<span class="material-symbols-outlined text-[18px]">cloud</span>
+</div>
+<span class="text-gray-900 dark:text-white font-medium">iCloud Photos</span>
+</div>
+<button class="text-primary text-sm font-semibold hover:text-orange-600 transition-colors">Connect</button>
+</div>
+<!-- Dropbox -->
+<div class="flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center w-8 h-8 rounded-full bg-indigo-50 dark:bg-indigo-900/20 text-indigo-600 dark:text-indigo-400">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</div>
+<span class="text-gray-900 dark:text-white font-medium">Dropbox</span>
+</div>
+<button class="text-primary text-sm font-semibold hover:text-orange-600 transition-colors">Connect</button>
+</div>
+</div>
+</div>
+<!-- Status Section (Conditional Example) -->
+<div class="space-y-3">
+<h3 class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-tight tracking-wider uppercase px-1">Recent Activity</h3>
+<div class="flex flex-col gap-3 p-4 rounded-xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/5 shadow-sm">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-gray-900 dark:text-white text-sm font-semibold leading-normal flex items-center gap-2">
+<span class="material-symbols-outlined animate-spin text-primary text-[18px]">sync</span>
+                            Generating ZIP...
+                        </p>
+<span class="text-xs font-medium text-gray-400">45%</span>
+</div>
+<div class="rounded-full bg-gray-100 dark:bg-gray-700 h-1.5 overflow-hidden">
+<div class="h-full rounded-full bg-primary transition-all duration-500 ease-out" style="width: 45%;"></div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-normal leading-normal">This usually takes about 2-3 minutes.</p>
+</div>
+</div>
+<!-- Footer -->
+<div class="pt-4 pb-8 text-center">
+<p class="text-gray-400 dark:text-gray-500 text-xs">Export links and temporary files are valid for 30 days.</p>
+<a class="text-primary text-xs font-medium mt-2 inline-block" href="#">Need help?</a>
+</div>
+</div>
+</div>
+</body></html>

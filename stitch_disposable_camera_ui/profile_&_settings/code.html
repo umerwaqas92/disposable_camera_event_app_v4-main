@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile &amp; Settings</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec7f13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#2C241B",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-filled {
+            font-family: 'Material Symbols Outlined';
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for clean horizontal scroll if needed */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-gray-100 antialiased selection:bg-primary/30">
+<div class="relative min-h-screen flex flex-col pb-24 overflow-x-hidden w-full max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 transition-colors duration-200">
+<div class="flex items-center justify-between px-4 h-14">
+<button class="flex items-center justify-center w-10 h-10 -ml-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 active:scale-95 transition-all text-primary">
+<span class="material-symbols-outlined text-[28px]">chevron_left</span>
+</button>
+<h1 class="text-base font-bold leading-tight tracking-tight flex-1 text-center pr-8">Profile &amp; Settings</h1>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 pt-2">
+<!-- Profile Header -->
+<div class="flex flex-col items-center py-6 gap-4">
+<div class="relative group cursor-pointer">
+<div class="w-28 h-28 rounded-full border-4 border-white dark:border-surface-dark shadow-lg overflow-hidden bg-gray-200 relative">
+<img alt="Alex Smith" class="w-full h-full object-cover" data-alt="Young woman smiling in outdoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtdTrjWamUOLxdwjMViO-IPfC-hmeP-Eqpy03YLLI4H7Lt1TmJYGkksK-7ttDGihxgO5vWAE4--DC_1YniR05JMkTBVOqbeWvVTWYguoyqDcRZWWqvMhngItksoki7e6f6VflmzL2_se1AzXXF8byVBogJh-8ODT43ONZqgzb8QqN440e0kxKfhYuf1cmWDgrf1CQ-iQT7KktzPrylqjfE_QDETbPtkn_QFxz_ELNWpm4mVitPQpLOzFhtwv1FGOD9YoyLv-_Qz3E"/>
+<!-- Edit Overlay -->
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">edit</span>
+</div>
+</div>
+<div class="absolute bottom-0 right-0 bg-primary text-white rounded-full p-1.5 border-[3px] border-background-light dark:border-background-dark flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+</div>
+</div>
+<div class="text-center">
+<h2 class="text-2xl font-bold text-[#181411] dark:text-white tracking-tight">Alex Smith</h2>
+<p class="text-primary font-medium text-sm mt-0.5">@alexsnaps</p>
+</div>
+</div>
+<!-- Stats Row -->
+<div class="grid grid-cols-3 gap-3 mb-8">
+<div class="flex flex-col items-center justify-center bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+<span class="text-2xl font-bold text-[#181411] dark:text-white tracking-tight">12</span>
+<span class="text-[11px] uppercase tracking-wider font-semibold text-gray-500 dark:text-gray-400 mt-1">Events</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+<span class="text-2xl font-bold text-[#181411] dark:text-white tracking-tight">340</span>
+<span class="text-[11px] uppercase tracking-wider font-semibold text-gray-500 dark:text-gray-400 mt-1">Photos</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+<span class="text-2xl font-bold text-[#181411] dark:text-white tracking-tight">8</span>
+<span class="text-[11px] uppercase tracking-wider font-semibold text-gray-500 dark:text-gray-400 mt-1">Rolls</span>
+</div>
+</div>
+<!-- Settings Groups -->
+<div class="flex flex-col gap-6">
+<!-- Account Group -->
+<section>
+<h3 class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider px-2 mb-2">Account</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm overflow-hidden border border-gray-100 dark:border-gray-800">
+<!-- Item -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+<span class="text-[15px] font-medium text-[#181411] dark:text-white">Personal Information</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 text-[20px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</button>
+<div class="h-px bg-gray-100 dark:bg-gray-800 mx-4"></div>
+<!-- Item -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<span class="text-[15px] font-medium text-[#181411] dark:text-white">Notifications</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 text-[20px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</button>
+<div class="h-px bg-gray-100 dark:bg-gray-800 mx-4"></div>
+<!-- Item -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<span class="text-[15px] font-medium text-[#181411] dark:text-white">Password &amp; Security</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 text-[20px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Camera Group -->
+<section>
+<h3 class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider px-2 mb-2">Camera</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm overflow-hidden border border-gray-100 dark:border-gray-800">
+<!-- Toggle Item -->
+<div class="w-full flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">save_alt</span>
+</div>
+<span class="text-[15px] font-medium text-[#181411] dark:text-white">Auto-save to Roll</span>
+</div>
+<!-- Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="h-px bg-gray-100 dark:bg-gray-800 mx-4"></div>
+<!-- Toggle Item -->
+<div class="w-full flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">flash_on</span>
+</div>
+<span class="text-[15px] font-medium text-[#181411] dark:text-white">Flash Default On</span>
+</div>
+<!-- Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Support & Legal Group -->
+<section>
+<h3 class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider px-2 mb-2">Support &amp; Legal</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm overflow-hidden border border-gray-100 dark:border-gray-800">
+<!-- Item -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<span class="text-[15px] font-medium text-[#181411] dark:text-white">Help Center</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 text-[20px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</button>
+<div class="h-px bg-gray-100 dark:bg-gray-800 mx-4"></div>
+<!-- Item -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">policy</span>
+</div>
+<span class="text-[15px] font-medium text-[#181411] dark:text-white">Privacy Policy</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 text-[20px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Actions -->
+<section class="flex flex-col gap-3 mt-4 mb-8">
+<button class="w-full bg-surface-light dark:bg-surface-dark text-[#181411] dark:text-white font-semibold py-3.5 rounded-xl border border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+                        Log Out
+                    </button>
+<button class="w-full text-red-600 dark:text-red-400 font-semibold py-3.5 rounded-xl hover:bg-red-50 dark:hover:bg-red-900/10 transition-colors text-sm">
+                        Delete Account
+                    </button>
+<div class="text-center mt-2">
+<p class="text-xs text-gray-400">Version 1.0.2 (Build 420)</p>
+</div>
+</section>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 z-50 w-full max-w-md bg-white dark:bg-[#1f1914] border-t border-gray-200 dark:border-gray-800 pb-safe">
+<div class="flex justify-around items-center h-16 px-2">
+<!-- Tab 1 -->
+<button class="flex flex-col items-center justify-center w-16 h-full gap-1 text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300 transition-colors">
+<span class="material-symbols-outlined text-[26px]">photo_library</span>
+<span class="text-[10px] font-medium">Gallery</span>
+</button>
+<!-- Camera Action Button -->
+<div class="relative -top-6">
+<button class="flex items-center justify-center w-16 h-16 rounded-full bg-[#181411] dark:bg-black text-white shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:scale-105 active:scale-95 transition-transform border-4 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-[32px]">camera</span>
+</button>
+</div>
+<!-- Tab 3 (Active) -->
+<button class="flex flex-col items-center justify-center w-16 h-full gap-1 text-primary transition-colors">
+<span class="material-symbols-filled text-[26px]">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</button>
+</div>
+<!-- Safe Area Spacer for iOS Home Indicator -->
+<div class="h-5 w-full bg-white dark:bg-[#1f1914]"></div>
+</nav>
+</div>
+<script>
+        // Simple script to toggle dark mode for demonstration purposes
+        // In a real app, this would be handled by system preference or user settings
+        // To test dark mode, add class="dark" to the html tag
+    </script>
+</body></html>

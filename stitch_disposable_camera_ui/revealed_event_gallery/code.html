@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revealed Event Gallery</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec7f13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }.no-scrollbar {
+            -ms-overflow-style: none;scrollbar-width: none;}
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 flex items-center justify-between bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm p-4 border-b border-slate-200 dark:border-white/10">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full active:bg-slate-200 dark:active:bg-white/10 cursor-pointer">
+<span class="material-symbols-outlined text-slate-900 dark:text-white" style="font-size: 24px;">arrow_back</span>
+</div>
+<div class="flex flex-col items-center flex-1 mx-2">
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight text-center">Sarah's 30th Birthday</h2>
+</div>
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full active:bg-slate-200 dark:active:bg-white/10 cursor-pointer">
+<span class="material-symbols-outlined text-slate-900 dark:text-white" style="font-size: 24px;">settings</span>
+</div>
+</header>
+<main class="flex flex-col flex-1 pb-24">
+<div class="px-4 py-3 text-center">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">142 Memories • Unlocked 2 hours ago</p>
+</div>
+<div class="px-4 pb-6">
+<div class="group relative flex flex-col items-stretch justify-start rounded-xl overflow-hidden shadow-sm bg-white dark:bg-white/5 border border-slate-100 dark:border-white/5">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover relative" data-alt="Abstract blurred lights at a party representing a video highlight reel" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJ3cPRk-lBP0DEorYcJH17napq7yTJHyHT6daOM-CgbYjqzT0jJ-gjXJfOtZCj-pNgvGYFVbAC9d4vmHjbzkLQdkgWpidJb097TXZsYbaWXmvIbD7iMMAlUwBkf6hQ8rdcMi4UNSwyMvhJlLcqYwCbJuKR_a3j256lYKsvPMmRYnEUEFjvu7pPMy0fkkfbCcTCiHcC3jZmOFzks3jg31T7QdfwMeVayjsC82sk4P6PN5Q22E9y8U3-OuLuz1toCoOYhWuAnpYycUA");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="size-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-size: 32px;">play_arrow</span>
+</div>
+</div>
+</div>
+<div class="flex w-full flex-col items-stretch justify-center gap-1 p-4">
+<div class="flex items-center justify-between">
+<div>
+<p class="text-slate-900 dark:text-white text-lg font-bold leading-tight">Event Highlights</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal mt-1">Watch a quick recap of the night</p>
+</div>
+<button class="flex shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary text-white text-sm font-bold shadow-md active:opacity-90 transition-opacity">
+<span>Play Movie</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="pl-4 pb-4">
+<div class="flex items-center justify-between pr-4 mb-3">
+<h3 class="text-slate-900 dark:text-white text-base font-bold">Collections</h3>
+<button class="text-primary text-xs font-bold uppercase tracking-wider">Manage</button>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar pr-4 pb-2">
+<button class="flex min-w-[110px] flex-col gap-3 rounded-xl bg-primary p-3 shadow-md shadow-orange-500/20 active:scale-95 transition-transform text-left">
+<div class="size-8 rounded-full bg-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-size: 20px;">folder_open</span>
+</div>
+<div>
+<p class="text-white text-sm font-bold leading-tight">All Media</p>
+<p class="text-white/80 text-[10px] font-medium mt-0.5">142 Items</p>
+</div>
+</button>
+<button class="group flex min-w-[110px] flex-col gap-3 rounded-xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 p-3 shadow-sm active:scale-95 transition-transform text-left">
+<div class="size-8 rounded-full bg-orange-100 dark:bg-orange-500/20 flex items-center justify-center group-hover:bg-orange-200 dark:group-hover:bg-orange-500/30 transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">restaurant</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-sm font-bold leading-tight">Dinner</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] font-medium mt-0.5">32 Items</p>
+</div>
+</button>
+<button class="group flex min-w-[110px] flex-col gap-3 rounded-xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 p-3 shadow-sm active:scale-95 transition-transform text-left">
+<div class="size-8 rounded-full bg-purple-100 dark:bg-purple-500/20 flex items-center justify-center group-hover:bg-purple-200 dark:group-hover:bg-purple-500/30 transition-colors">
+<span class="material-symbols-outlined text-purple-600 dark:text-purple-400" style="font-size: 20px;">celebration</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-sm font-bold leading-tight">Party</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] font-medium mt-0.5">68 Items</p>
+</div>
+</button>
+<button class="group flex min-w-[110px] flex-col gap-3 rounded-xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 p-3 shadow-sm active:scale-95 transition-transform text-left">
+<div class="size-8 rounded-full bg-pink-100 dark:bg-pink-500/20 flex items-center justify-center group-hover:bg-pink-200 dark:group-hover:bg-pink-500/30 transition-colors">
+<span class="material-symbols-outlined text-pink-600 dark:text-pink-400" style="font-size: 20px;">favorite</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-sm font-bold leading-tight">Favorites</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] font-medium mt-0.5">12 Items</p>
+</div>
+</button>
+</div>
+</div>
+<div class="sticky top-[73px] z-40 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm pt-2 pb-3 px-4 flex items-center justify-between border-b border-slate-200/60 dark:border-white/5">
+<div class="flex items-center gap-2">
+<h2 class="text-slate-900 dark:text-white text-sm font-bold">All Media</h2>
+<span class="flex items-center justify-center h-5 px-1.5 rounded bg-slate-200 dark:bg-white/10 text-[10px] font-bold text-slate-600 dark:text-slate-300">142</span>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center gap-1.5 px-3 h-8 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 shadow-sm active:bg-slate-50 dark:active:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 18px;">filter_list</span>
+<span class="text-xs font-bold text-slate-700 dark:text-slate-200">Filter</span>
+</button>
+<button class="flex size-8 items-center justify-center rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 shadow-sm active:bg-slate-50 dark:active:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 18px;">grid_view</span>
+</button>
+</div>
+</div>
+<div class="px-4 mt-3">
+<div class="grid grid-cols-2 gap-3">
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 shadow-sm cursor-pointer group">
+<div class="absolute top-2 right-2 z-10 bg-primary px-2 py-0.5 rounded text-[10px] font-bold text-white uppercase tracking-wider shadow-sm">New</div>
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Candid shot of people laughing at a birthday dinner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAWcZB-X66K-DChLqnRpKAHrCkg4pi0fOCRMHx0JDwZKiSjWrSOoaPYhUvx9dgTVzziyzx0PH-0Zb0BzHHVZCuTDxr_50ijtkmSYVOdfoCsoLfOb2AuxgVZ8DHGzm-ncMNOLhp9XskC42r3HLdSgFyNpbj0EOEbyE_s33Wv2gx697Rbg3srbFcmhRmttUxT8ae5wF9oiVD9CeNachlXGkcorXiHo2qCie_2DczCOCh2p4NS017e7IIAY8OtBaDYSKdaY6NpelMs-IE");'></div>
+<div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<div class="size-6 rounded-full bg-slate-300 border border-white/20 bg-cover bg-center" data-alt="User avatar for mike_photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZm7KelI8gbbU48nP3OD5DlV_ONu_w1cE2QyC2EqJSvtRH4wkGCjBxHwVa14edUA5EpOAwsgZlxZTEJPrE-uTlaE1YyGGhZ5vs6SP5GOJkWXhxz8duuVinCkBrtpgeK7VZ0TVDJlptH8Jeg5aks6A3VJQA5JwQqF9Z2H6ra025COYBxTORByKiSjCY1dWz1wKgFKdB-SuC_j25eAfnhdguqkYoUqJXvjaMHcdz__w9fLiZyk4grrRnb_njwJXJ02YBHy6enpuPmq4")'></div>
+<div class="flex flex-col">
+<p class="text-xs font-bold text-white leading-none">@mike_photo</p>
+<p class="text-[10px] font-medium text-white/70 leading-none mt-1">10:42 PM</p>
+</div>
+</div>
+</div>
+<div class="relative aspect-square overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 shadow-sm cursor-pointer group">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Close up of a birthday cake with candles lit" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZrlnP8nHT4jhHa9CbQjxRwRP__wu8ZSXtrdqhZpfJ0l_3FOoMSyy0OeHCoy-pe3PX7vaG9O4FqUf2NvyWIRYQYJjJphKXtDvbS-PKCSEndyQeE1BWiNcQCw9UYBI-jWGkeFBsJp25Il7qWtuTq5FxLkKmrTP-GnRyKbDQwzIxtzbmje_KQ6jC-xJcqlTLg8-RjFA79mnZqidgiaKSDOTAIbd8_L3C2J4VxQ8o7J_AmfHngVaFxSH0izPToEZjte77Ul_-LNb_5OQ");'></div>
+<div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<div class="size-6 rounded-full bg-purple-500 border border-white/20 flex items-center justify-center text-[10px] text-white font-bold">SJ</div>
+<div class="flex flex-col">
+<p class="text-xs font-bold text-white leading-none">@sarah_jane</p>
+<p class="text-[10px] font-medium text-white/70 leading-none mt-1">9:15 PM</p>
+</div>
+</div>
+</div>
+<div class="relative aspect-square overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 shadow-sm cursor-pointer group">
+<div class="absolute top-2 right-2 z-10">
+<span class="material-symbols-outlined text-white drop-shadow-md" style="font-size: 20px;">videocam</span>
+</div>
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Group of friends dancing on a dance floor" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYvkhpHySA6CcV65B-6uT44mZeX50RA0UA369n0SFZYUJFK8ljClTNVlUXEVz9JFKf-Y6bAExMJVjH-oudpyyXjDfx_VtSZLWNbP5LgLbYs2fJGC5a4Vwf909CzStL2PQ02Va4htxoyjgBkATd6zkc8iLGTXSWW0fLG1YOouj-ZAj92tiK3VT5TirM6fra1vr0Mk7GG30p2PA5296kP_-rVPYekdzt0Pv6lm5c9UDMuvClflo4OMQgyzZRvKofFpL21-2JoD2fSEU");'></div>
+<div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<div class="size-6 rounded-full bg-blue-500 border border-white/20 bg-cover bg-center" data-alt="User avatar for josh_pix" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBvLT0G_9LmR5-l-gcUJjugASArLjZTTYoj6N-RNYw74cTHtsZOEiyUF2ED3hO5wvP0uQkDBoEyo6qI2McWno6Lkqup5ewiVhQnWVppdQQ6U0ZI89bl8JvWoTpbIOESlCqFaomyLoOBfQyDZrRXvEfBsg53J62Y4PvOJM81k1unUj0MeD_F8OXiE-HQVMVQBU6tF73GVYmxXCeGLDoZOZXCF-zZni_BwqwZPY9bnV5iZjbUq3jj_qwn2-5lw9aGjDDZKateBnBDBEY")'></div>
+<div class="flex flex-col">
+<p class="text-xs font-bold text-white leading-none">@josh_pix</p>
+<p class="text-[10px] font-medium text-white/70 leading-none mt-1">11:03 PM</p>
+</div>
+</div>
+</div>
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 shadow-sm cursor-pointer group">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Selfie of two friends holding drinks" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBHgiyLmXprjBLPilfV1FFDO6mvpFK8lXwnVwsm3zTzwnx7ma2i-aKLLSgtwmFBHiwE6czPLUhTrdYwdA5ezB7pHD2y3u4BGohJ-8lRTl-G6PxfvQGaG3RvTW4aqivg8ybfpvGpSIAcpq5KwSXlqiJ32SY558R0dI3wLwimC_wuMwovsUWFhAvtwoWhGNeV9QkLBQRwiK5apReLf3evlTTTHO3-K6-EmkgHxDLxTLFipGF8iQFQBw1ySEhi0WY0d8Hk8Auu8W6wUYc");'></div>
+<div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<div class="size-6 rounded-full bg-green-500 border border-white/20 flex items-center justify-center text-[10px] text-white font-bold">AL</div>
+<div class="flex flex-col">
+<p class="text-xs font-bold text-white leading-none">@amy_lens</p>
+<p class="text-[10px] font-medium text-white/70 leading-none mt-1">10:15 PM</p>
+</div>
+</div>
+</div>
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 shadow-sm cursor-pointer group">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Detail shot of party decorations and balloons" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD_Cj-X418-s06cqmEjFx17RnVRAzGXi0Db-pUdM6zbfBOSmExB69CKvgeuqnR9CZZoANcRHBcEpZkLm8x_w6Lza193lUJFiz_RwbrJtJkckgagmyFMdR1jFwKHXFBnTOW6Xk0aYZHcKsMYQHIMO6otSQ8wi7HqFz-VbCIi7dh5fUwDdL2DCzfAPsKvB6RQtD-dSwmypY91kEyIdJn_RPAx9OHAal20EZu-3Ym87WvEZGqpo5G_kzZN2u7hkf7pXLEr1BONTxFwLGY");'></div>
+<div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<div class="size-6 rounded-full bg-slate-300 border border-white/20 bg-cover bg-center" data-alt="User avatar for tom_snaps" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5-RbM4Ran5qJRHu8nfCXt3_N8dhN4Ty_XoDugeo8QjVUohlCIuJtG4o_tNLLZ_VV7cTfcFikEQITcREd5hZKgtjlaTDzSYLSeMN73EnP6u7bt8AJa131aCcxbaZYQRr6oVmFGvFJSMTRkgy3m6RJf35aAObHsM1OefU81y0J8HN6Brj8hrGSEp8n34DomB_2ieoNSUFmXKU0oaU2jh8KKoTCrxvBacD1Jn9bXfitJvU7SEOxzyqMenhyqgOFhSzjl4le-GxcsJJw")'></div>
+<div class="flex flex-col">
+<p class="text-xs font-bold text-white leading-none">@tom_snaps</p>
+<p class="text-[10px] font-medium text-white/70 leading-none mt-1">8:45 PM</p>
+</div>
+</div>
+</div>
+<div class="relative aspect-square overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 shadow-sm cursor-pointer group">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Someone opening a gift box" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDT30jL0eu8Kvv05QZIPnMa4PhXa_7lXqStO_e6Z71tSScE3xvHZmIW-A7KbsbaGMlPcLNXP7nAKlzQVhPGNOZOKuiqJSa0sNGD8STup2iwcSBL2TGj1FbRUbI08sS_1Q7RCRcf8cC_I8zxdYHpP7jgVTBLj6FFl29cuS_t3C8Fbd09duTy7AxIUxQy7q7FWmvwH3zroKaFOrbPtoFCZL79HlYxhxtj5UBW61l5LtXmKXBdfGLPOsADI8ptXykg2rYi4nOPKO4Jx3s");'></div>
+<div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<div class="size-6 rounded-full bg-pink-500 border border-white/20 flex items-center justify-center text-[10px] text-white font-bold">JC</div>
+<div class="flex flex-col">
+<p class="text-xs font-bold text-white leading-none">@jen_cams</p>
+<p class="text-[10px] font-medium text-white/70 leading-none mt-1">10:55 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4 mt-3 grid grid-cols-2 gap-3 opacity-50">
+<div class="aspect-square rounded-lg bg-slate-200 dark:bg-white/5 animate-pulse"></div>
+<div class="aspect-[4/5] rounded-lg bg-slate-200 dark:bg-white/5 animate-pulse"></div>
+</div>
+</main>
+<div class="fixed bottom-6 right-6 z-50">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-orange-500/30 hover:bg-orange-600 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 28px;">play_arrow</span>
+</button>
+</div>
+</div>
+
+</body></html>

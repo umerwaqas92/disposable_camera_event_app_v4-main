@@ -1,0 +1,477 @@
+# Disposable Camera Event App - Flutter Implementation Plan
+
+**Status:** ✅ Complete (24/24 tasks completed - 100%)
+**Last Updated:** 2026-01-16
+**Tech Stack:** Flutter, GetX, Plus Jakarta Sans Font
+
+---
+
+## Progress Overview
+
+### ✅ Completed (24/24 tasks) - 100%
+
+- [x] Project Setup & Configuration
+- [x] Design System Implementation
+- [x] Routing Configuration
+- [x] Shared UI Components
+- [x] Welcome Screen (Fully Implemented)
+- [x] Login Screen (Fully Implemented)
+- [x] Sign Up Screen (Fully Implemented)
+- [x] Guest Landing Screen (Fully Implemented)
+- [x] Guest Consent Screen (Fully Implemented)
+- [x] Guest Camera Screen (Fully Implemented)
+- [x] Capture Confirmation Screen (Fully Implemented)
+- [x] Host Dashboard Screen (Fully Implemented)
+- [x] Create Event Screen (Fully Implemented)
+- [x] Event Details & Share Screen (Fully Implemented)
+- [x] Revealed Gallery Screen (Fully Implemented)
+- [x] Gallery Export Screen (Fully Implemented)
+- [x] Photobook Ordering Screen (Fully Implemented)
+- [x] Profile & Settings Screen (Fully Implemented)
+- [x] Subscription Options Screen (Fully Implemented)
+
+---
+
+## Project Structure
+
+```
+lib/
+├── main.dart                 # ✅ Updated with GetX
+├── app/
+│   ├── routes/
+│   │   ├── app_routes.dart   # ✅ Route constants
+│   │   └── app_pages.dart    # ✅ Route definitions
+│   └── theme/
+│       ├── app_colors.dart   # ✅ Color constants
+│       ├── app_theme.dart    # ✅ Theme configuration
+│       ├── app_text_styles.dart # ✅ Typography
+│       └── app_dimensions.dart # ✅ Spacing
+├── features/
+│   ├── auth/
+│   │   └── views/
+│   │       ├── welcome_screen.dart    # ✅ Complete
+│   │       ├── login_screen.dart     # ✅ Complete
+│   │       └── signup_screen.dart    # ✅ Complete
+│   ├── guest/
+│   │   └── views/
+│   │       ├── guest_landing_screen.dart      # ✅ Complete
+│   │       ├── guest_consent_screen.dart      # ✅ Complete
+│   │       ├── guest_camera_screen.dart       # ✅ Complete
+│   │       └── capture_confirmation_screen.dart # ✅ Complete
+│   ├── host/
+│   │   └── views/
+│   │       ├── host_dashboard_screen.dart    # ✅ Complete
+│   │       ├── create_event_screen.dart      # ✅ Complete
+│   │       └── event_details_share_screen.dart # ✅ Complete
+│   ├── gallery/
+│   │   └── views/
+│   │       ├── revealed_gallery_screen.dart  # ✅ Complete
+│   │       ├── gallery_export_screen.dart    # ✅ Complete
+│   │       └── photobook_ordering_screen.dart # ✅ Complete
+│   ├── profile/
+│   │   └── views/
+│   │       └── profile_settings_screen.dart  # ✅ Complete
+│   └── subscription/
+│       └── views/
+│           └── subscription_options_screen.dart # ✅ Complete
+└── shared/
+    ├── widgets/
+    │   ├── buttons/
+    │   │   ├── primary_button.dart    # ✅
+    │   │   ├── secondary_button.dart  # ✅
+    │   │   ├── icon_button.dart       # ✅
+    │   │   └── fab_button.dart        # ✅
+    │   ├── forms/
+    │   │   ├── app_text_field.dart    # ✅
+    │   │   ├── app_password_field.dart # ✅
+    │   │   └── app_switch.dart        # ✅
+    │   └── navigation/
+    │       ├── app_app_bar.dart       # ✅
+    │       └── bottom_nav_bar.dart    # ✅
+    └── controllers/
+        └── theme_controller.dart     # ✅
+```
+
+---
+
+## Design System Reference
+
+### Colors
+```dart
+Primary: #EC7F13 (Orange)
+Background Light: #F8F7F6
+Background Dark: #221910
+Surface Light: #FFFFFF
+Surface Dark: #2D241B
+Text Main Light: #181411
+Text Main Dark: #F8F7F6
+Text Sub Light: #897561
+Text Sub Dark: #B0A69E
+```
+
+### Typography
+```dart
+Font: Plus Jakarta Sans
+Weights: 200, 400, 500, 700, 800
+Sizes: 10px, 12px, 14px, 16px, 18px, 20px, 24px, 32px, 40px
+```
+
+### Border Radius
+```dart
+Small: 4px
+Medium: 8px
+Large: 12px
+XLarge: 16px
+XXLarge: 24px
+```
+
+---
+
+## Screen Implementation Details
+
+### ✅ 1. Welcome Screen (COMPLETE)
+**File:** `lib/features/auth/views/welcome_screen.dart`
+**Source:** `stitch_disposable_camera_ui/welcome_/_onboarding/code.html`
+
+**Features:**
+- [x] DISPO header
+- [x] Carousel with 3 slides (PageView)
+- [x] Animated page indicators
+- [x] Features grid (Instant/Scan to Join, Raw/No Retakes, Delay/Wait for it)
+- [x] "Join an Event" button → navigates to guest landing
+- [x] "Host a Party" button → navigates to signup
+- [x] "Already have an account? Log in" link
+
+---
+
+### ✅ 2. Login Screen (COMPLETE)
+**File:** `lib/features/auth/views/login_screen.dart`
+**Source:** `stitch_disposable_camera_ui/host_login/`
+
+**Features:**
+- [x] Email input field
+- [x] Password input field with visibility toggle
+- [x] "Forgot password?" link
+- [x] Login button
+- [x] Social login buttons (Apple, Google)
+- [x] "Don't have an account? Sign up" link
+
+---
+
+### ✅ 3. Sign Up Screen (COMPLETE)
+**File:** `lib/features/auth/views/signup_screen.dart`
+**Source:** `stitch_disposable_camera_ui/host_sign_up/`
+
+**Features:**
+- [x] Full name input
+- [x] Email input
+- [x] Password input
+- [x] Terms & conditions checkbox
+- [x] Sign up button
+- [x] Social sign-up options
+- [x] "Already have an account? Log in" link
+
+---
+
+### ✅ 4. Guest Landing Screen (COMPLETE)
+**File:** `lib/features/guest/views/guest_landing_screen.dart`
+**Source:** `stitch_disposable_camera_ui/guest_landing_page_(no_app)/`
+
+**Features:**
+- [x] Event name display with live status badge (pulsing dot)
+- [x] Hero message: "Add your point of view"
+- [x] "No app download required" subtitle
+- [x] Privacy assurance bullets
+- [x] "Enable Camera & Start" button
+
+---
+
+### ✅ 5. Guest Consent Screen (COMPLETE)
+**File:** `lib/features/guest/views/guest_consent_screen.dart`
+**Source:** `stitch_disposable_camera_ui/guest_consent_&_join/`
+
+**Features:**
+- [x] Event details card
+- [x] Host info with avatar
+- [x] Access code display (X7Y-992)
+- [x] Privacy feature cards (No GPS, Anonymous metadata, Auto-expiry)
+- [x] Consent checkbox
+- [x] "Accept & Open Camera" button
+
+---
+
+### ✅ 6. Guest Camera Screen (COMPLETE)
+**File:** `lib/features/guest/views/guest_camera_screen.dart`
+**Source:** `stitch_disposable_camera_ui/guest_camera_view/`
+
+**Features:**
+- [x] Camera preview using `camera` package
+- [x] 3x3 grid overlay
+- [x] Event timer countdown (top center)
+- [x] Shot counter (12/24)
+- [x] Folder selector (Ceremony, Reception, Party)
+- [x] Large circular shutter button
+- [x] Flash toggle with "Auto" indicator
+- [x] Filter indicator ("Summer 1998")
+
+---
+
+### ✅ 7. Capture Confirmation Screen (COMPLETE)
+**File:** `lib/features/guest/views/capture_confirmation_screen.dart`
+**Source:** `stitch_disposable_camera_ui/guest_capture_confirmation/`
+
+**Features:**
+- [x] Success checkmark animation with elastic effect
+- [x] Polaroid photo preview with tilt effect
+- [x] Photo number display (#024)
+- [x] "Take Another Shot" button
+- [x] "Back to Home" button
+
+---
+
+### ✅ 8. Host Dashboard Screen (COMPLETE)
+**File:** `lib/features/host/views/host_dashboard_screen.dart`
+**Source:** `stitch_disposable_camera_ui/my_events_dashboard_(host)_1/2/3/`
+
+**Features:**
+- [x] Segmented tabs (Active / Past events)
+- [x] Event cards with cover image, name, status badge, shot count
+- [x] Status badges: LIVE, DEVELOPING, REVEALED, REVEALS IN
+- [x] Pulsing LIVE indicator animation
+- [x] Empty state illustration
+- [x] FAB for create event
+- [x] Bottom navigation bar (Events, Camera, Profile)
+
+---
+
+### ✅ 9. Create Event Screen (COMPLETE)
+**File:** `lib/features/host/views/create_event_screen.dart`
+**Source:** `stitch_disposable_camera_ui/create_new_event/`
+
+**Features:**
+- [x] Event name input
+- [x] Start date/time picker
+- [x] End date/time picker
+- [x] Reveal time selector (Immediately, Next Morning, Custom)
+- [x] Roll size slider (12-36 shots)
+- [x] Custom folder creation with add/remove
+- [x] Film stock selector (Vintage 90s, Noir B&W, Warm Summer, Cool Winter)
+- [x] Cover image upload (16:10 aspect ratio)
+- [x] "Create Event" button
+
+---
+
+### ✅ 10. Event Details & Share Screen (COMPLETE)
+**File:** `lib/features/host/views/event_details_share_screen.dart`
+**Source:** `stitch_disposable_camera_ui/host_event_details_&_share/`
+
+**Features:**
+- [x] Live event banner with pulsing dot
+- [x] QR code for sharing
+- [x] Access code display (X7Y-992) with copy
+- [x] Copy link button
+- [x] Share button
+- [x] Event folders section with guest selection toggle
+- [x] Event rules display
+- [x] Locked gallery preview
+
+---
+
+### ✅ 11. Revealed Gallery Screen (COMPLETE)
+**File:** `lib/features/gallery/views/revealed_gallery_screen.dart`
+**Source:** `stitch_disposable_camera_ui/revealed_event_gallery/`
+
+**Features:**
+- [x] Event highlights video thumbnail with play button
+- [x] Collection horizontal scroll (All, Dinner, Party, Favorites)
+- [x] Photo grid (2 columns) with varying aspect ratios
+- [x] User attribution (@username) with avatars
+- [x] Filter and Grid view toggle buttons
+- [x] "NEW" badges on recent photos
+- [x] Video indicators
+- [x] FAB for slideshow
+- [x] Loading indicator at bottom
+
+---
+
+### ✅ 12. Gallery Export Screen (COMPLETE)
+**File:** `lib/features/gallery/views/gallery_export_screen.dart`
+**Source:** `stitch_disposable_camera_ui/gallery_export_options/`
+
+**Features:**
+- [x] Summary card (248 photos, 1.2 GB)
+- [x] Direct download option (ZIP)
+- [x] Cloud sync options (Google Photos, iCloud, Dropbox)
+- [x] Export progress indicator (45%)
+- [x] Success state with checkmark
+- [x] 30-day validity footer notice
+
+---
+
+### ✅ 13. Photobook Ordering Screen (COMPLETE)
+**File:** `lib/features/gallery/views/photobook_ordering_screen.dart`
+**Source:** `stitch_disposable_camera_ui/photobook_ordering_flow/`
+
+**Features:**
+- [x] Hero: "Your event is developed!" with stats
+- [x] Mystery preview card with "Top Secret" book mockup
+- [x] Format selection (Softcover $15 / Hardcover $25)
+- [x] Customization toggles (Film borders, Date stamp)
+- [x] Extra copies stepper (+/- buttons)
+- [x] Dynamic price calculation
+- [x] Free shipping badge
+- [x] "Order to Print" button
+
+---
+
+### ✅ 14. Profile & Settings Screen (COMPLETE)
+**File:** `lib/features/profile/views/profile_settings_screen.dart`
+**Source:** `stitch_disposable_camera_ui/profile_&_settings/`
+
+**Features:**
+- [x] Profile photo with camera edit button
+- [x] Name and username display
+- [x] Stats row (12 Events, 340 Photos, 8 Rolls)
+- [x] Account settings (Personal Info, Notifications, Password)
+- [x] Camera toggles (Auto-save to Roll, Flash Default On)
+- [x] Support & Legal links (Help Center, Privacy Policy)
+- [x] Log Out button
+- [x] Delete Account button
+- [x] Version info (1.0.2)
+- [x] Bottom navigation bar
+
+---
+
+### ✅ 15. Subscription Options Screen (COMPLETE)
+**File:** `lib/features/subscription/views/subscription_options_screen.dart`
+**Source:** `stitch_disposable_camera_ui/subscription_options/`
+
+**Features:**
+- [x] Headline: "Host memorable events"
+- [x] Single Event Pass card ($49/event)
+- [x] Annual Host Pass card ($99/year) with "Best Value" badge
+- [x] Radio circle selection indicators
+- [x] Feature lists with checkmarks
+- [x] "Secured by Apple App Store" trust badge
+- [x] "Continue to Payment" button
+- [x] Links (Restore Purchases, Terms, Privacy)
+- [x] Auto-renew notice
+
+---
+
+## Dependencies Used
+
+```yaml
+dependencies:
+  get: ^4.6.6                    # State management & routing
+  google_fonts: ^6.2.1            # Plus Jakarta Sans font
+  camera: ^0.11.0                 # Camera functionality
+  image_picker: ^1.1.2            # Image picker
+  cached_network_image: ^3.3.1    # Image caching
+  share_plus: ^9.0.0              # Share functionality
+  url_launcher: ^6.3.0            # Open links
+  intl: ^0.19.0                   # Date formatting
+  flutter_svg: ^2.0.10            # SVG support
+```
+
+---
+
+## Commands to Run
+
+```bash
+# Install dependencies
+flutter pub get
+
+# Run the app
+flutter run
+
+# Check for issues (without building)
+flutter analyze
+
+# Format code
+dart format .
+
+# Run tests
+flutter test
+```
+
+---
+
+## Design Reference
+
+All UI designs are located in:
+```
+stitch_disposable_camera_ui/
+├── welcome_/_onboarding/code.html         ✅ Implemented
+├── host_login/code.html                   ✅ Implemented
+├── host_sign_up/code.html                 ✅ Implemented
+├── guest_landing_page_(no_app)/code.html  ✅ Implemented
+├── guest_consent_&_join/code.html         ✅ Implemented
+├── guest_camera_view/code.html            ✅ Implemented
+├── guest_capture_confirmation/code.html   ✅ Implemented
+├── my_events_dashboard_(host)_1/code.html ✅ Implemented
+├── create_new_event/code.html             ✅ Implemented
+├── host_event_details_&_share/code.html   ✅ Implemented
+├── revealed_event_gallery/code.html       ✅ Implemented
+├── gallery_export_options/code.html       ✅ Implemented
+├── photobook_ordering_flow/code.html      ✅ Implemented
+├── profile_&_settings/code.html           ✅ Implemented
+└── subscription_options/code.html         ✅ Implemented
+```
+
+---
+
+## Notes
+
+- **Dark Mode:** All screens support dark mode via `Theme.of(context).brightness`
+- **Responsive:** Max width constrained to 448px (mobile-first)
+- **Navigation:** Uses GetX named routes (`Get.toNamed()`, `Get.back()`)
+- **State Management:** GetX Controllers with `.obs` reactive variables
+- **Fonts:** Plus Jakarta Sans downloaded to `assets/fonts/`
+- **Icons:** Material Icons (using `Icons.*`)
+- **Null Safety:** All code uses `withValues(alpha:)` instead of deprecated `withOpacity()`
+
+---
+
+## Key Implementation Patterns
+
+### Toggle Switch Pattern
+```dart
+Container(
+  width: 44,
+  height: 24,
+  decoration: BoxDecoration(
+    color: value ? AppColors.primary : AppColors.gray200,
+    borderRadius: BorderRadius.circular(999),
+  ),
+  child: AnimatedAlign(
+    duration: const Duration(milliseconds: 200),
+    alignment: value ? Alignment.centerRight : Alignment.centerLeft,
+    child: Container(...),
+  ),
+)
+```
+
+### Obx Reactive Widget Pattern
+```dart
+Obx(() => Text(
+  controller.variable.value,
+  style: ...,
+))
+```
+
+### Navigation Pattern
+```dart
+// Navigate forward
+Get.toNamed(AppRoutes.someRoute, arguments: {...});
+
+// Navigate back
+Get.back();
+
+// Receive arguments
+final data = Get.arguments as Map<String, dynamic>;
+```
+
+---
+
+**All screens have been implemented and are ready for testing!**

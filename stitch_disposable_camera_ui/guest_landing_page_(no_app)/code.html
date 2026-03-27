@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guest Landing Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                    "primary": "#ec7f13",
+                    "background-light": "#f8f7f6",
+                    "background-dark": "#221910",
+                },
+                fontFamily: {
+                    "display": ["Plus Jakarta Sans", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Background decorative elements for modern feel -->
+<div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/10 dark:bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -left-20 w-72 h-72 bg-primary/5 dark:bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Top Header / Event Badge Area -->
+<div class="flex w-full justify-center pt-8 px-4 z-10">
+<div class="inline-flex items-center gap-2 bg-white dark:bg-white/10 border border-slate-100 dark:border-white/10 shadow-sm rounded-lg px-3 py-1.5 backdrop-blur-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-300">Joining:</span>
+<span class="text-sm font-bold text-slate-800 dark:text-white truncate max-w-[150px] sm:max-w-xs">Sarah &amp; Tom's Wedding</span>
+</div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col items-center justify-center px-6 w-full max-w-md mx-auto z-10">
+<!-- Hero Icon: Stylized Camera/Lens -->
+<div class="mb-8 relative group">
+<div class="absolute inset-0 bg-primary/20 dark:bg-primary/10 rounded-full blur-xl transform group-hover:scale-110 transition-transform duration-500"></div>
+<div class="relative bg-white dark:bg-white/5 border-4 border-slate-50 dark:border-white/10 rounded-3xl p-6 shadow-xl shadow-primary/5">
+<span class="material-symbols-outlined text-primary text-[64px] leading-none" style="font-variation-settings: 'FILL' 0, 'wght' 300;">
+                        photo_camera
+                    </span>
+</div>
+</div>
+<!-- Headline & Subtext -->
+<div class="flex flex-col gap-3 text-center mb-8">
+<h1 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight">
+                    Add your point of view.
+                </h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-relaxed max-w-[280px] mx-auto">
+                    No app download required. Photos are automatically uploaded to the shared guestbook.
+                </p>
+</div>
+<!-- Action Area -->
+<div class="w-full flex flex-col gap-4">
+<button class="group relative w-full flex items-center justify-center overflow-hidden rounded-lg h-14 px-6 bg-primary hover:bg-primary/90 text-white shadow-lg shadow-primary/25 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined mr-2 group-hover:animate-pulse">
+                        shutter_speed
+                    </span>
+<span class="text-lg font-bold tracking-wide">Enable Camera &amp; Start</span>
+</button>
+<p class="text-slate-400 dark:text-slate-500 text-xs font-medium text-center flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+                    Safe &amp; Secure. No other data is accessed.
+                </p>
+</div>
+</div>
+<!-- Footer / Legal -->
+<footer class="flex flex-col items-center gap-4 pb-8 px-6 z-10">
+<div class="flex items-center justify-center gap-6">
+<a class="text-slate-400 dark:text-slate-500 text-sm hover:text-primary transition-colors" href="#">Terms</a>
+<span class="w-1 h-1 rounded-full bg-slate-300 dark:bg-slate-700"></span>
+<a class="text-slate-400 dark:text-slate-500 text-sm hover:text-primary transition-colors" href="#">Privacy</a>
+</div>
+<p class="text-slate-300 dark:text-slate-600 text-xs">© 2024 POV Camera App</p>
+</footer>
+</div>
+</body></html>
